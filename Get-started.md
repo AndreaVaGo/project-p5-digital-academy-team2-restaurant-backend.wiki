@@ -65,6 +65,8 @@
 
 ## 3. Estructura del Proyecto
 
+**Estructura por feats.**
+
 ```
 goxu/
 ├── src/
@@ -237,17 +239,6 @@ El proyecto sigue una **arquitectura en capas** (Layered Architecture) basada en
 | **TokenRefreshFilter** | Renovación automática de tokens |
 | **Mappers** | Conversión entre Entity ↔ DTO |
 | **DTOs** | Objetos de transferencia de datos (request/response) |
-
-### Flujo de autenticación
-
-```
-Cliente → POST /api/register → Crea usuario (BCrypt)
-Cliente → POST /api/auth/login → Devuelve JWT
-Cliente → Request con Authorization: Bearer <JWT>
-         → TokenRefreshFilter → Renovación automática
-         → SecurityConfiguration → Validación JWT
-         → Controller → Service → Repository → DB
-```
 
 ### Principios aplicados
 
