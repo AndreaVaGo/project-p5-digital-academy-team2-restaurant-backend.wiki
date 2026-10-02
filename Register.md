@@ -176,3 +176,7 @@ La configuración de seguridad se encuentra en `SecurityConfiguration`:
 | Contraseña corta | `400 Bad Request` — "La contraseña debe tener al menos 8 caracteres" |
 | Contraseñas no coinciden | `400 Bad Request` — "Las contraseñas no coinciden" |
 | Email ya registrado | `409 Conflict` — "El correo ya está registrado, goxu" |
+
+## Esquema de registro de usuario
+
+<img width="480" alt="Esquema registro de usuario" src="https://github.com/user-attachments/assets/dc9e9781-16b0-484f-a7f1-d67449b8804e" />
