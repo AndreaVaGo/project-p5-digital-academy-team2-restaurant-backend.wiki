@@ -107,3 +107,22 @@ La configuración de seguridad se encuentra en `SecurityConfiguration`:
 | Token expirado | `401 Unauthorized` |
 | Token inválido | `401 Unauthorized` |
 | Acceso sin token | `401 Unauthorized` |
+
+## Diagrama de secuencia de login y autenticación
+
+<img width="720" alt="Esquema login y autenticación" src="https://github.com/user-attachments/assets/edfbb41c-5cdb-4d34-bf3e-3126d05cd57f" />
+
+
+## Flujo de autenticación con JWT
+
+Secuencia lineal de 24 pasos.
+
+  <a href="images/jwt-secuencia-lineal.png">
+    <img width="480" alt="jwt-secuencia-lineal" src="https://github.com/user-attachments/assets/827145b5-7275-456a-93f4-cd0c82306b8b" />  
+  </a>
+</p>
+
+<p align="center"><sub>Haz clic en la imagen para verla a tamaño completo.</sub></p>
+
+
+
