@@ -11,7 +11,6 @@
 
 | Escritorio | Móvil |
 |---|---|
-<img width="1280" height="1312" alt="dashboard-admin" src="https://github.com/user-attachments/assets/d7f0ce08-20b1-40fa-9f5d-d649cfe28f28" />
 
 **Ruta (front):** `/admin` (nombre de ruta `admin-dashboard`, dentro del layout `AdminLayout`). Protegida en el router por `meta: { roles: ["ADMIN"] }`.
 
