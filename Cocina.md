@@ -1,4 +1,4 @@
-# Cocina — Gestión de Pedidos (Backend)
+# Cocina — Gestión de Pedidos
 
 > Soporte en el backend para que cocina pueda cambiar el estado de un pedido, incluido el estado "con retraso".
 
